@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-08-05T00:45:34.563887" rpa="false" schemaversion="5">
+<suite id="s1" name="Register" source="C:\Users\HP\Desktop\Cdiscount_test\Suites\Register.robot">
+<kw name="open browser setup" owner="Setup" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:45:34.821944" level="INFO">Opening browser 'chrome' to base url 'https://tutorialsninja.com/demo'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-05T00:45:34.821768" elapsed="34.542355"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-05T00:46:09.364484" elapsed="0.037628"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:45:34.821430" elapsed="34.580866"/>
+</kw>
+<test id="s1-t1" name="Inscription d'un nouveau compte" line="8">
+<kw name="GIVEN L'utilisateur est sur la page d'inscription" owner="RegisterPage">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:09.403982" level="INFO">Opening url 'https://tutorialsninja.com/demo/index.php?route=account/register'</msg>
+<arg>${REGISTER_URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-08-05T00:46:09.403796" elapsed="1.748959"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:09.403441" elapsed="1.749541"/>
+</kw>
+<kw name="WHEN il remplit tous les champs du formulaire" owner="RegisterPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.154235" level="INFO">Typing text 'Abir' into text field '//input[@id="input-firstname"]'.</msg>
+<arg>${xpath.firstname}</arg>
+<arg>${FIRST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.153909" elapsed="0.071707"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.226205" level="INFO">Typing text 'Ait' into text field '//input[@id="input-lastname"]'.</msg>
+<arg>${xpath.lastname}</arg>
+<arg>${LAST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.225878" elapsed="0.054919"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.281260" level="INFO">Typing text 'khadijaait101@gmail.com' into text field '//input[@id="input-email"]'.</msg>
+<arg>${xpath.email}</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.281006" elapsed="0.056602"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.338113" level="INFO">Typing text '0601020304' into text field '//input[@id="input-telephone"]'.</msg>
+<arg>${xpath.phone}</arg>
+<arg>${TELEPHONE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.337854" elapsed="0.050359"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.388658" level="INFO">Typing password into text field '//input[@id="input-password"]'.</msg>
+<msg time="2025-08-05T00:46:11.409195" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${xpath.password}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.388411" elapsed="0.051055"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.439890" level="INFO">Typing password into text field '//input[@id="input-confirm"]'.</msg>
+<msg time="2025-08-05T00:46:11.460464" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${xpath.password_conf}</arg>
+<arg>${PASSWORD_CONF}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.439669" elapsed="0.049677"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.489675" level="INFO">Selecting checkbox '//input[@type="checkbox"]'.</msg>
+<arg>${xpath.checkbox}</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.489500" elapsed="0.054054"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:11.153588" elapsed="0.390077"/>
+</kw>
+<kw name="AND il clique sur le bouton &quot;continuer&quot;" owner="RegisterPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:11.545244" level="INFO">Clicking button '//input[@type="submit"]'.</msg>
+<arg>${xpath.continuer}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:11.544910" elapsed="0.617865"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:11.544012" elapsed="0.618879"/>
+</kw>
+<kw name="THEN le compte de l'utilisateur est créé avec succès" owner="RegisterPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.323166" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-05T00:46:12.323387" level="FAIL">Page should have contained text 'Your Account Has Been Created!' but did not.</msg>
+<arg>Your Account Has Been Created!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="FAIL" start="2025-08-05T00:46:12.163923" elapsed="0.160870">Page should have contained text 'Your Account Has Been Created!' but did not.</status>
+</kw>
+<status status="FAIL" start="2025-08-05T00:46:12.163402" elapsed="0.161517">Page should have contained text 'Your Account Has Been Created!' but did not.</status>
+</kw>
+<doc>Test d'inscription d'un nouvel utilisateur</doc>
+<tag>RBF001</tag>
+<status status="FAIL" start="2025-08-05T00:46:09.402414" elapsed="2.922893">Page should have contained text 'Your Account Has Been Created!' but did not.</status>
+</test>
+<test id="s1-t2" name="Se connecter avec des identifiants valides" line="16">
+<kw name="GIVEN L'utilisateur est sur la page de login" owner="LoginPage">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.327242" level="INFO">Opening url 'https://tutorialsninja.com/demo/index.php?route=account/login'</msg>
+<arg>${LOGIN_URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-08-05T00:46:12.327074" elapsed="0.324563"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:12.326886" elapsed="0.324847"/>
+</kw>
+<kw name="WHEN il entre un email et un password valide" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.652481" level="INFO">Typing text 'khadijaait101@gmail.com' into text field '//input[@id="input-email"]'.</msg>
+<arg>${Xpath.email}</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:12.652311" elapsed="0.056936"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.709632" level="INFO">Typing password into text field '//input[@id="input-password"]'.</msg>
+<msg time="2025-08-05T00:46:12.729738" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Xpath.password}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:12.709415" elapsed="0.048856"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:12.652083" elapsed="0.106284"/>
+</kw>
+<kw name="AND clique sur le bouton &quot;Login&quot;" owner="LoginPage">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.759202" level="INFO">Clicking button '//input[@type="submit"]'.</msg>
+<arg>${Xpath.login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-05T00:46:12.758906" elapsed="0.043352"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:12.758691" elapsed="0.043678"/>
+</kw>
+<kw name="THEN l'utilisateur est bien connecté" owner="LoginPage">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-05T00:46:12.812155" level="INFO">Current page contains text 'My Account'.</msg>
+<arg>My Account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-08-05T00:46:12.802925" elapsed="0.009407"/>
+</kw>
+<status status="PASS" start="2025-08-05T00:46:12.802691" elapsed="0.009800"/>
+</kw>
+<doc>Test de connexion d'un utilisateur avec des identifiants valides</doc>
+<tag>RBF002</tag>
+<status status="PASS" start="2025-08-05T00:46:12.326432" elapsed="0.486398"/>
+</test>
+<status status="FAIL" start="2025-08-05T00:45:34.565291" elapsed="38.248371"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">RBF001</stat>
+<stat pass="1" fail="0" skip="0">RBF002</stat>
+</tag>
+<suite>
+<stat name="Register" id="s1" pass="1" fail="1" skip="0">Register</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
